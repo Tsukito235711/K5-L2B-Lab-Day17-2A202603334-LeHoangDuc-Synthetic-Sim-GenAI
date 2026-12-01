@@ -8,9 +8,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 0043cbf5.png](../labels_carla/overlay/0043cbf5.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối sau mưa, đường hơi ướt, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 02. 097fbf54.png
 
@@ -18,9 +18,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 097fbf54.png](../labels_carla/overlay/097fbf54.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối sau mưa, đường hơi ướt, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không 
 
 ## 03. 1351ff43.png
 
@@ -28,9 +28,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1351ff43.png](../labels_carla/overlay/1351ff43.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 04. 1ec8b76a.png
 
@@ -38,9 +38,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1ec8b76a.png](../labels_carla/overlay/1ec8b76a.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt, xe con và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 05. 2b359456.png
 
@@ -48,9 +48,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 2b359456.png](../labels_carla/overlay/2b359456.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người, chỉ thấy 1 góc lốp xe ở dưới xe buýt
+- Nhận xét nhãn: chuẩn, nhãn ô tô cần xem xét kĩ hơn
+- Cần cải thiện kịch bản: không
 
 ## 06. 316d1bd3.png
 
@@ -58,9 +58,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 316d1bd3.png](../labels_carla/overlay/316d1bd3.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 07. 3c3a5540.png
 
@@ -68,9 +68,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 3c3a5540.png](../labels_carla/overlay/3c3a5540.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người và 1 ô tô, chỉ thấy 1 góc lốp xe ở dưới xe buýt
+- Nhận xét nhãn: chuẩn, nhãn ô tô dưới xe buýt cần xem xét kĩ hơn
+- Cần cải thiện kịch bản: không
 
 ## 08. 40394169.png
 
@@ -78,9 +78,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 40394169.png](../labels_carla/overlay/40394169.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người, không có ô tô
+- Nhận xét nhãn: không có ô tô mới đúng
+- Cần cải thiện kịch bản: không
 
 ## 09. 4cdef839.png
 
@@ -88,9 +88,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 4cdef839.png](../labels_carla/overlay/4cdef839.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 10. 506e3c94.png
 
@@ -98,9 +98,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 506e3c94.png](../labels_carla/overlay/506e3c94.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 11. 5b7d2bfe.png
 
@@ -108,9 +108,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 5b7d2bfe.png](../labels_carla/overlay/5b7d2bfe.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 12. 6274601d.png
 
@@ -118,9 +118,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 6274601d.png](../labels_carla/overlay/6274601d.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 13. 659549ba.png
 
@@ -128,9 +128,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 659549ba.png](../labels_carla/overlay/659549ba.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người và 1 ô tô
+- Nhận xét nhãn: nhãn o tô dưới xe buýt bị sai
+- Cần cải thiện kịch bản: không
 
 ## 14. 6b3f55f3.png
 
@@ -138,9 +138,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 6b3f55f3.png](../labels_carla/overlay/6b3f55f3.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người và ô tô
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 15. 72f550e0.png
 
@@ -148,9 +148,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 72f550e0.png](../labels_carla/overlay/72f550e0.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 16. 8a6f0943.png
 
@@ -158,9 +158,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 8a6f0943.png](../labels_carla/overlay/8a6f0943.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và 2 người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 17. 8ebd5b5d.png
 
@@ -168,9 +168,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 8ebd5b5d.png](../labels_carla/overlay/8ebd5b5d.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 18. 96ed17c4.png
 
@@ -178,9 +178,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 96ed17c4.png](../labels_carla/overlay/96ed17c4.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không 
 
 ## 19. 9aa52ae6.png
 
@@ -188,9 +188,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 9aa52ae6.png](../labels_carla/overlay/9aa52ae6.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 20. a126bc19.png
 
@@ -198,9 +198,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn a126bc19.png](../labels_carla/overlay/a126bc19.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 21. a3cc7d29.png
 
@@ -208,9 +208,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn a3cc7d29.png](../labels_carla/overlay/a3cc7d29.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người và ô tô
+- Nhận xét nhãn: thừa nhãn car dưới xe buýt
+- Cần cải thiện kịch bản: không
 
 ## 22. aa16401a.png
 
@@ -218,9 +218,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn aa16401a.png](../labels_carla/overlay/aa16401a.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 23. b5167bd2.png
 
@@ -228,9 +228,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn b5167bd2.png](../labels_carla/overlay/b5167bd2.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 24. ba18d40f.png
 
@@ -238,9 +238,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn ba18d40f.png](../labels_carla/overlay/ba18d40f.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và khó thấy người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 25. cac46a37.png
 
@@ -248,9 +248,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn cac46a37.png](../labels_carla/overlay/cac46a37.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt, ô tô và khó thấy người
+- Nhận xét nhãn: thừa nhãn car dưới bus
+- Cần cải thiện kịch bản: không
 
 ## 26. d5f2d73a.png
 
@@ -258,9 +258,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn d5f2d73a.png](../labels_carla/overlay/d5f2d73a.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 27. dc597ecd.png
 
@@ -268,9 +268,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn dc597ecd.png](../labels_carla/overlay/dc597ecd.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và khó thấy người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 28. e04b23dc.png
 
@@ -278,9 +278,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn e04b23dc.png](../labels_carla/overlay/e04b23dc.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và 2 người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 29. e2d4c819.png
 
@@ -288,9 +288,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn e2d4c819.png](../labels_carla/overlay/e2d4c819.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: chuẩn
+- Cần cải thiện kịch bản: không
 
 ## 30. f49a4e3a.png
 
@@ -298,12 +298,12 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn f49a4e3a.png](../labels_carla/overlay/f49a4e3a.png)
 
-- Hiện trạng: 
-- Nhận xét nhãn: 
-- Cần cải thiện kịch bản: 
+- Hiện trạng: trời tối, thấy rõ xe buýt và người
+- Nhận xét nhãn: thừa nhãn car
+- Cần cải thiện kịch bản: không
 
 ## Tổng kết cả lô
 
-- 3 vấn đề lặp lại nhiều nhất: 
-- Tình huống còn thiếu: 
-- Đề xuất kịch bản cho lần chạy sau: 
+- 3 vấn đề lặp lại nhiều nhất: nhãn car dưới xe bus bị nhầm, đấy là đặc điểm của bus
+- Tình huống còn thiếu: mưa thấy giọt mưa khó nhìn
+- Đề xuất kịch bản cho lần chạy sau: mưa to khó nhìn
